@@ -1,16 +1,41 @@
-## Hi there 👋
+Hi, I'm Vaishnavi Helonde! 👋
 
-<!--
-**VaishnaviHelonde26/VaishnaviHelonde26** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+MCA Student | Aspiring Data Science Intern
 
-Here are some ideas to get you started:
+I'm passionate about Data Science, Data Analytics, and Python Programming. Currently learning and improving my technical skills through hands-on projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+👩‍💻 About Me
+
+- 🎓 Pursuing MCA
+- 📊 Interested in Data Science and Data Analytics
+- 🐍 Learning Python and SQL
+- 📈 Exploring Excel and Power BI
+- 💡 Interested in solving real-world problems through data
+
+🛠️ Technical Skills
+
+- Python
+- SQL
+- MySQL
+- Microsoft Excel
+- Pandas
+- NumPy
+- Streamlit
+- HTML & CSS
+
+📂 My Projects
+
+Smart Store Management and Sales Analytics System
+
+- Python-based store management application
+- Product inventory and sales tracking
+- Customer billing and sales analytics
+
+🎯 Career Goal
+
+Looking for opportunities as a Data Science Intern to learn, grow, and contribute to real-world projects.
+
+📫 Connect With Me
+
+- GitHub: https://github.com/VaishnaviHelonde26
+- LinkedIn: http://linkedin.com/in/vaishnavi-helonde-72b699437
